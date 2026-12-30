@@ -42,6 +42,25 @@ img {
     border: 1px solid lightgray;
 }
 
+.profile-images {
+    display: flex;
+    gap: 12px;
+}
+
+.profile-images img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+}
+
+.profile-icon {
+    border-radius: 50%;
+}
+
+.profile-photo {
+    border-radius: 12px;
+}
+
 .book .cover {
     padding: 20px;
 }
@@ -59,6 +78,17 @@ img {
 }
 
 @media (min-width: 480px) {
+    .profile {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .profile-images img {
+        width: 96px;
+        height: 96px;
+    }
+
     .container {
         display: flex;
         max-width: 1024px;
